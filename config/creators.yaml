@@ -3,9 +3,12 @@ creators:
     twitch: kaicenat
     active: true
 
-  - name: Ohne Pixel
+  - name: OhnePixel
     twitch: ohnepixel
     active: true
+    layout: stacked
+    cam:  {x: 100, y: 630, w: 540, h: 450}
+    game: {x: 480, y: 0,   w: 1143, h: 1080}
 
   - name: IShowSpeed
     twitch: ishowspeed
